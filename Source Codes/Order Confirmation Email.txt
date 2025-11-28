@@ -1,0 +1,23 @@
+Dear {!HandsMen_Order__c.HandsMen_Customer__c},
+
+Your order #{!HandsMen_Order__c.Name} has been confirmed!
+
+Thank you for shopping with us.
+
+Best Regards,
+
+Sales Team
+
+ 
+
+Low Stock Alert Email Template:-
+
+ 
+
+Dear Inventory Manager,
+This is to inform you that the stock for the following product is running low:
+Product Name: {!Inventory__c.HandsMen_Product__c}
+Current Stock Quantity: {!Inventory__c.Stock_Quantity__c}
+Please take the necessary steps to restock this item immediately.
+Best Regards,  
+Inventory Monitoring System
